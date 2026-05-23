@@ -1,0 +1,82 @@
+{
+  "sheetName": "Sheet3",
+  "sourceRange": "A1:B15",
+  "rowCountIncludingHeader": 15,
+  "columnCount": 2,
+  "columnContract": [
+    {
+      "index": 0,
+      "excelColumn": "A",
+      "key": "A__Feb",
+      "header": "Feb"
+    },
+    {
+      "index": 1,
+      "excelColumn": "B",
+      "key": "B__19375",
+      "header": 19375
+    }
+  ],
+  "records": [
+    {
+      "_excelRow": 2,
+      "A__Feb": "Mar",
+      "B__19375": 49997.490000000005
+    },
+    {
+      "_excelRow": 3,
+      "A__Feb": "Apr",
+      "B__19375": 73142.25
+    },
+    {
+      "_excelRow": 4,
+      "A__Feb": "May",
+      "B__19375": 124861.84999999999
+    },
+    {
+      "_excelRow": 5,
+      "A__Feb": "Jun",
+      "B__19375": 80781.54000000001
+    },
+    {
+      "_excelRow": 6,
+      "A__Feb": "Jul",
+      "B__19375": 65685.47
+    },
+    {
+      "_excelRow": 7,
+      "A__Feb": "Aug",
+      "B__19375": 95898.3
+    },
+    {
+      "_excelRow": 8,
+      "A__Feb": "Sep",
+      "B__19375": 69254.03
+    },
+    {
+      "_excelRow": 9,
+      "A__Feb": "Oct",
+      "B__19375": 63620.549999999996
+    },
+    {
+      "_excelRow": 12,
+      "A__Feb": "Mar",
+      "B__19375": 22669.77
+    },
+    {
+      "_excelRow": 13,
+      "A__Feb": "Apr",
+      "B__19375": 61531.65999999999
+    },
+    {
+      "_excelRow": 14,
+      "A__Feb": "May",
+      "B__19375": 60582.07
+    },
+    {
+      "_excelRow": 15,
+      "A__Feb": "Jun",
+      "B__19375": 103396.82
+    }
+  ]
+}

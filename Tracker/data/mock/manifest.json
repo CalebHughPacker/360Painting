@@ -1,0 +1,55 @@
+{
+  "generatedFor": "Tracker mock data",
+  "formatNote": "Each JSON file preserves the source sheet's columns via columnContract entries containing original header text, Excel column letter, and a stable JSON key.",
+  "sheets": [
+    {
+      "sheetName": "Jobs Completed (2)",
+      "file": "Jobs_Completed_2.json",
+      "sourceRange": "A1:AV140",
+      "columns": 48,
+      "records": 139
+    },
+    {
+      "sheetName": "Sheet3",
+      "file": "Sheet3.json",
+      "sourceRange": "A1:B15",
+      "columns": 2,
+      "records": 12
+    },
+    {
+      "sheetName": "Jobs Completed",
+      "file": "Jobs_Completed.json",
+      "sourceRange": "A1:AV140",
+      "columns": 48,
+      "records": 139
+    },
+    {
+      "sheetName": "Scheduled Jobs",
+      "file": "Scheduled_Jobs.json",
+      "sourceRange": "A1:AO19",
+      "columns": 41,
+      "records": 18
+    },
+    {
+      "sheetName": "Seth Estimates",
+      "file": "Seth_Estimates.json",
+      "sourceRange": "A1:AN573",
+      "columns": 40,
+      "records": 572
+    },
+    {
+      "sheetName": "Close Rate",
+      "file": "Close_Rate.json",
+      "sourceRange": "A1:A13",
+      "columns": 1,
+      "records": 9
+    },
+    {
+      "sheetName": "Sheet1",
+      "file": "Sheet1.json",
+      "sourceRange": "A1:L7",
+      "columns": 12,
+      "records": 6
+    }
+  ]
+}

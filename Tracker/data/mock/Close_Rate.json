@@ -1,0 +1,52 @@
+{
+  "sheetName": "Close Rate",
+  "sourceRange": "A1:A13",
+  "rowCountIncludingHeader": 13,
+  "columnCount": 1,
+  "columnContract": [
+    {
+      "index": 0,
+      "excelColumn": "A",
+      "key": "A__Seth_Total_Close_Rate",
+      "header": "Seth Total Close Rate"
+    }
+  ],
+  "records": [
+    {
+      "_excelRow": 2,
+      "A__Seth_Total_Close_Rate": 0.3111888111888112
+    },
+    {
+      "_excelRow": 3,
+      "A__Seth_Total_Close_Rate": "Seth YTD Close Rate"
+    },
+    {
+      "_excelRow": 4,
+      "A__Seth_Total_Close_Rate": 0.3333
+    },
+    {
+      "_excelRow": 6,
+      "A__Seth_Total_Close_Rate": "Chris Total Close Rate"
+    },
+    {
+      "_excelRow": 7,
+      "A__Seth_Total_Close_Rate": 0.2
+    },
+    {
+      "_excelRow": 9,
+      "A__Seth_Total_Close_Rate": "Corey Total Close Rate"
+    },
+    {
+      "_excelRow": 10,
+      "A__Seth_Total_Close_Rate": 0.4167
+    },
+    {
+      "_excelRow": 12,
+      "A__Seth_Total_Close_Rate": "Luke Total Close Rate"
+    },
+    {
+      "_excelRow": 13,
+      "A__Seth_Total_Close_Rate": 0.402
+    }
+  ]
+}

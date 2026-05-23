@@ -1,0 +1,172 @@
+{
+  "sheetName": "Sheet1",
+  "sourceRange": "A1:L7",
+  "rowCountIncludingHeader": 7,
+  "columnCount": 12,
+  "columnContract": [
+    {
+      "index": 0,
+      "excelColumn": "A",
+      "key": "A__1125",
+      "header": 11.25
+    },
+    {
+      "index": 1,
+      "excelColumn": "B",
+      "key": "B__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 2,
+      "excelColumn": "C",
+      "key": "C__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 3,
+      "excelColumn": "D",
+      "key": "D__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 4,
+      "excelColumn": "E",
+      "key": "E__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 5,
+      "excelColumn": "F",
+      "key": "F__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 6,
+      "excelColumn": "G",
+      "key": "G__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 7,
+      "excelColumn": "H",
+      "key": "H__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 8,
+      "excelColumn": "I",
+      "key": "I__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 9,
+      "excelColumn": "J",
+      "key": "J__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 10,
+      "excelColumn": "K",
+      "key": "K__Unlabeled",
+      "header": null
+    },
+    {
+      "index": 11,
+      "excelColumn": "L",
+      "key": "L__4731024",
+      "header": 47310.24
+    }
+  ],
+  "records": [
+    {
+      "_excelRow": 2,
+      "A__1125": 89.46,
+      "B__Unlabeled": null,
+      "C__Unlabeled": null,
+      "D__Unlabeled": null,
+      "E__Unlabeled": null,
+      "F__Unlabeled": null,
+      "G__Unlabeled": null,
+      "H__Unlabeled": null,
+      "I__Unlabeled": null,
+      "J__Unlabeled": null,
+      "K__Unlabeled": null,
+      "L__4731024": 13729
+    },
+    {
+      "_excelRow": 3,
+      "A__1125": 63.24,
+      "B__Unlabeled": null,
+      "C__Unlabeled": null,
+      "D__Unlabeled": null,
+      "E__Unlabeled": null,
+      "F__Unlabeled": null,
+      "G__Unlabeled": null,
+      "H__Unlabeled": null,
+      "I__Unlabeled": null,
+      "J__Unlabeled": null,
+      "K__Unlabeled": null,
+      "L__4731024": 5266.78
+    },
+    {
+      "_excelRow": 4,
+      "A__1125": null,
+      "B__Unlabeled": null,
+      "C__Unlabeled": 155.8,
+      "D__Unlabeled": null,
+      "E__Unlabeled": null,
+      "F__Unlabeled": null,
+      "G__Unlabeled": null,
+      "H__Unlabeled": null,
+      "I__Unlabeled": null,
+      "J__Unlabeled": null,
+      "K__Unlabeled": null,
+      "L__4731024": null
+    },
+    {
+      "_excelRow": 5,
+      "A__1125": 281.25,
+      "B__Unlabeled": null,
+      "C__Unlabeled": null,
+      "D__Unlabeled": null,
+      "E__Unlabeled": null,
+      "F__Unlabeled": null,
+      "G__Unlabeled": null,
+      "H__Unlabeled": null,
+      "I__Unlabeled": null,
+      "J__Unlabeled": null,
+      "K__Unlabeled": null,
+      "L__4731024": 10.88
+    },
+    {
+      "_excelRow": 6,
+      "A__1125": 30,
+      "B__Unlabeled": null,
+      "C__Unlabeled": null,
+      "D__Unlabeled": null,
+      "E__Unlabeled": null,
+      "F__Unlabeled": null,
+      "G__Unlabeled": null,
+      "H__Unlabeled": null,
+      "I__Unlabeled": null,
+      "J__Unlabeled": null,
+      "K__Unlabeled": null,
+      "L__4731024": null
+    },
+    {
+      "_excelRow": 7,
+      "A__1125": 308,
+      "B__Unlabeled": null,
+      "C__Unlabeled": null,
+      "D__Unlabeled": 500,
+      "E__Unlabeled": null,
+      "F__Unlabeled": null,
+      "G__Unlabeled": null,
+      "H__Unlabeled": null,
+      "I__Unlabeled": null,
+      "J__Unlabeled": null,
+      "K__Unlabeled": null,
+      "L__4731024": null
+    }
+  ]
+}

@@ -9,3 +9,4 @@ C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Debug\net9.0\Tracker.Cor
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Debug\net9.0\refint\Tracker.Core.dll
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Debug\net9.0\Tracker.Core.pdb
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Debug\net9.0\ref\Tracker.Core.dll
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Debug\net9.0\Tracker.Core.sourcelink.json

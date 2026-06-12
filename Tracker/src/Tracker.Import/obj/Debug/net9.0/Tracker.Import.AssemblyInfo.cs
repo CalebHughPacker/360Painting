@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tracker.Import")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f55f8edd8d38bc616559be6ef9d322bd8c06885")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tracker.Import")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tracker.Import")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

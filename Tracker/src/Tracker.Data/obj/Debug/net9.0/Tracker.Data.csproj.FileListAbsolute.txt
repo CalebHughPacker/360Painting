@@ -9,3 +9,8 @@ C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\obj\Debug\net9.0\Tracker.Dat
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\obj\Debug\net9.0\refint\Tracker.Data.dll
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\obj\Debug\net9.0\Tracker.Data.pdb
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\obj\Debug\net9.0\ref\Tracker.Data.dll
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\bin\Debug\net9.0\Tracker.Core.dll
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\bin\Debug\net9.0\Tracker.Core.pdb
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\obj\Debug\net9.0\Tracker.Data.csproj.AssemblyReference.cache
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\obj\Debug\net9.0\Tracker.Data.sourcelink.json
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Data\obj\Debug\net9.0\Tracker..CB3CEF3B.Up2Date

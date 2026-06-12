@@ -1,3 +1,5 @@
+C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\.msCoverageSourceRootsMapping_Tracker.Tests
+C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\CoverletSourceRootsMapping_Tracker.Tests
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\testhost.dll
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\testhost.exe
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\xunit.runner.visualstudio.testadapter.dll
@@ -85,11 +87,16 @@ C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\zh-Hans\
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\Tracker.Core.dll
+C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\Tracker.Import.dll
+C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\Tracker.Core.pdb
+C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\bin\Debug\net9.0\Tracker.Import.pdb
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\Tracker.Tests.csproj.AssemblyReference.cache
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\Tracker.Tests.GeneratedMSBuildEditorConfig.editorconfig
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\Tracker.Tests.AssemblyInfoInputs.cache
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\Tracker.Tests.AssemblyInfo.cs
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\Tracker.Tests.csproj.CoreCompileInputs.cache
+C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\Tracker.Tests.sourcelink.json
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\Tracker..607F40BF.Up2Date
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\Tracker.Tests.dll
 C:\dev\Tracker\360Painting\Tracker\tests\Tracker.Tests\obj\Debug\net9.0\refint\Tracker.Tests.dll

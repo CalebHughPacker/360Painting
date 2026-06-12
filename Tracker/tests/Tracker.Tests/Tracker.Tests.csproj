@@ -18,4 +18,9 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Tracker.Core\Tracker.Core.csproj" />
+    <ProjectReference Include="..\..\src\Tracker.Import\Tracker.Import.csproj" />
+  </ItemGroup>
+
 </Project>

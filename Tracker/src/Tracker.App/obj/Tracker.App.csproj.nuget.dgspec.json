@@ -25,7 +25,17 @@
         "frameworks": {
           "net9.0-windows7.0": {
             "targetAlias": "net9.0-windows",
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj": {
+                "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj"
+              },
+              "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Data\\Tracker.Data.csproj": {
+                "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Data\\Tracker.Data.csproj"
+              },
+              "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj": {
+                "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj"
+              }
+            }
           }
         },
         "warningProperties": {
@@ -60,6 +70,191 @@
             },
             "Microsoft.WindowsDesktop.App.WPF": {
               "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj",
+        "projectName": "Tracker.Core",
+        "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj",
+        "packagesPath": "C:\\Users\\packe\\.nuget\\packages\\",
+        "outputPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\packe\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Data\\Tracker.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Data\\Tracker.Data.csproj",
+        "projectName": "Tracker.Data",
+        "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Data\\Tracker.Data.csproj",
+        "packagesPath": "C:\\Users\\packe\\.nuget\\packages\\",
+        "outputPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\packe\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj": {
+                "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj",
+        "projectName": "Tracker.Import",
+        "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj",
+        "packagesPath": "C:\\Users\\packe\\.nuget\\packages\\",
+        "outputPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\packe\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj": {
+                "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
             }
           },
           "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"

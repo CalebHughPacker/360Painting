@@ -411,6 +411,29 @@
         "build": {
           "build/net6.0/xunit.runner.visualstudio.props": {}
         }
+      },
+      "Tracker.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/Tracker.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Tracker.Core.dll": {}
+        }
+      },
+      "Tracker.Import/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Tracker.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Tracker.Import.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Tracker.Import.dll": {}
+        }
       }
     }
   },
@@ -932,11 +955,23 @@
         "xunit.runner.visualstudio.2.8.2.nupkg.sha512",
         "xunit.runner.visualstudio.nuspec"
       ]
+    },
+    "Tracker.Core/1.0.0": {
+      "type": "project",
+      "path": "../../src/Tracker.Core/Tracker.Core.csproj",
+      "msbuildProject": "../../src/Tracker.Core/Tracker.Core.csproj"
+    },
+    "Tracker.Import/1.0.0": {
+      "type": "project",
+      "path": "../../src/Tracker.Import/Tracker.Import.csproj",
+      "msbuildProject": "../../src/Tracker.Import/Tracker.Import.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net9.0": [
       "Microsoft.NET.Test.Sdk >= 17.12.0",
+      "Tracker.Core >= 1.0.0",
+      "Tracker.Import >= 1.0.0",
       "coverlet.collector >= 6.0.2",
       "xunit >= 2.9.2",
       "xunit.runner.visualstudio >= 2.8.2"
@@ -966,7 +1001,14 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj": {
+              "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj"
+            },
+            "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj": {
+              "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

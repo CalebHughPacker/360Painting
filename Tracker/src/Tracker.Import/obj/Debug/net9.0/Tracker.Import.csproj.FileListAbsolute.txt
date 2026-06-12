@@ -1,10 +1,15 @@
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\bin\Debug\net9.0\Tracker.Import.deps.json
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\bin\Debug\net9.0\Tracker.Import.dll
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\bin\Debug\net9.0\Tracker.Import.pdb
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\bin\Debug\net9.0\Tracker.Core.dll
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\bin\Debug\net9.0\Tracker.Core.pdb
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker.Import.csproj.AssemblyReference.cache
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker.Import.GeneratedMSBuildEditorConfig.editorconfig
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker.Import.AssemblyInfoInputs.cache
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker.Import.AssemblyInfo.cs
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker.Import.csproj.CoreCompileInputs.cache
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker.Import.sourcelink.json
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker..212F260A.Up2Date
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker.Import.dll
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\refint\Tracker.Import.dll
 C:\dev\Tracker\360Painting\Tracker\src\Tracker.Import\obj\Debug\net9.0\Tracker.Import.pdb

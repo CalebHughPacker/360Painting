@@ -1,11 +1,68 @@
 {
   "version": 3,
   "targets": {
-    "net9.0-windows7.0": {}
+    "net9.0-windows7.0": {
+      "Tracker.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/Tracker.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Tracker.Core.dll": {}
+        }
+      },
+      "Tracker.Data/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Tracker.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Tracker.Data.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Tracker.Data.dll": {}
+        }
+      },
+      "Tracker.Import/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Tracker.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Tracker.Import.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Tracker.Import.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Tracker.Core/1.0.0": {
+      "type": "project",
+      "path": "../Tracker.Core/Tracker.Core.csproj",
+      "msbuildProject": "../Tracker.Core/Tracker.Core.csproj"
+    },
+    "Tracker.Data/1.0.0": {
+      "type": "project",
+      "path": "../Tracker.Data/Tracker.Data.csproj",
+      "msbuildProject": "../Tracker.Data/Tracker.Data.csproj"
+    },
+    "Tracker.Import/1.0.0": {
+      "type": "project",
+      "path": "../Tracker.Import/Tracker.Import.csproj",
+      "msbuildProject": "../Tracker.Import/Tracker.Import.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net9.0-windows7.0": []
+    "net9.0-windows7.0": [
+      "Tracker.Core >= 1.0.0",
+      "Tracker.Data >= 1.0.0",
+      "Tracker.Import >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\packe\\.nuget\\packages\\": {}
@@ -31,7 +88,17 @@
       "frameworks": {
         "net9.0-windows7.0": {
           "targetAlias": "net9.0-windows",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj": {
+              "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Core\\Tracker.Core.csproj"
+            },
+            "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Data\\Tracker.Data.csproj": {
+              "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Data\\Tracker.Data.csproj"
+            },
+            "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj": {
+              "projectPath": "C:\\dev\\Tracker\\360Painting\\Tracker\\src\\Tracker.Import\\Tracker.Import.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

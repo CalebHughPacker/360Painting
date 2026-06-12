@@ -8,4 +8,10 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Tracker.Core\Tracker.Core.csproj" />
+    <ProjectReference Include="..\Tracker.Data\Tracker.Data.csproj" />
+    <ProjectReference Include="..\Tracker.Import\Tracker.Import.csproj" />
+  </ItemGroup>
+
 </Project>

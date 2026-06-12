@@ -7,14 +7,64 @@
   "targets": {
     ".NETCoreApp,Version=v9.0": {
       "Tracker.App/1.0.0": {
+        "dependencies": {
+          "Tracker.Core": "1.0.0",
+          "Tracker.Data": "1.0.0",
+          "Tracker.Import": "1.0.0"
+        },
         "runtime": {
           "Tracker.App.dll": {}
+        }
+      },
+      "Tracker.Core/1.0.0": {
+        "runtime": {
+          "Tracker.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Tracker.Data/1.0.0": {
+        "dependencies": {
+          "Tracker.Core": "1.0.0"
+        },
+        "runtime": {
+          "Tracker.Data.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Tracker.Import/1.0.0": {
+        "dependencies": {
+          "Tracker.Core": "1.0.0"
+        },
+        "runtime": {
+          "Tracker.Import.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "Tracker.App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Tracker.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Tracker.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Tracker.Import/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

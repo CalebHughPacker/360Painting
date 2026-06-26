@@ -14,4 +14,8 @@
     <ProjectReference Include="..\Tracker.Import\Tracker.Import.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Resource Include="Assets\HeaderPlaceholder.png" />
+  </ItemGroup>
+
 </Project>

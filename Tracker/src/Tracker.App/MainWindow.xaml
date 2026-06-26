@@ -1,109 +1,331 @@
 <Window x:Class="Tracker.App.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="360 Painting Tracker" Height="760" Width="1180" MinHeight="620" MinWidth="980">
+        Title="360 Painting Tracker"
+        Height="820"
+        Width="1380"
+        MinHeight="680"
+        MinWidth="1080"
+        Background="#F5F7FA"
+        FontFamily="Segoe UI">
     <Window.Resources>
+        <SolidColorBrush x:Key="PrimaryBrush" Color="#2563EB" />
+        <SolidColorBrush x:Key="TextBrush" Color="#172033" />
+        <SolidColorBrush x:Key="MutedBrush" Color="#64748B" />
+        <SolidColorBrush x:Key="BorderBrush" Color="#DCE3EC" />
+
+        <Style TargetType="Button">
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Padding" Value="14,8" />
+            <Setter Property="MinHeight" Value="36" />
+            <Setter Property="Background" Value="White" />
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+            <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+        </Style>
+        <Style x:Key="PrimaryButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+            <Setter Property="Background" Value="{StaticResource PrimaryBrush}" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="BorderBrush" Value="{StaticResource PrimaryBrush}" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+        </Style>
+        <Style x:Key="NavButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="#D7E0EC" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Padding" Value="16,11" />
+            <Setter Property="Margin" Value="8,2" />
+            <Setter Property="FontSize" Value="14" />
+        </Style>
+        <Style x:Key="SectionTitle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+            <Setter Property="FontSize" Value="24" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+        </Style>
+        <Style x:Key="SectionSubtitle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource MutedBrush}" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="Margin" Value="0,4,0,0" />
+        </Style>
         <Style x:Key="MetricCard" TargetType="Border">
             <Setter Property="Background" Value="White" />
-            <Setter Property="BorderBrush" Value="#D8DEE6" />
+            <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
             <Setter Property="BorderThickness" Value="1" />
-            <Setter Property="CornerRadius" Value="6" />
-            <Setter Property="Padding" Value="14" />
-            <Setter Property="Margin" Value="0,0,10,10" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="Padding" Value="18" />
+            <Setter Property="Margin" Value="0,0,12,12" />
         </Style>
         <Style x:Key="MetricLabel" TargetType="TextBlock">
-            <Setter Property="Foreground" Value="#64748B" />
+            <Setter Property="Foreground" Value="{StaticResource MutedBrush}" />
             <Setter Property="FontSize" Value="13" />
         </Style>
         <Style x:Key="MetricValue" TargetType="TextBlock">
-            <Setter Property="Foreground" Value="#111827" />
-            <Setter Property="FontSize" Value="26" />
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+            <Setter Property="FontSize" Value="28" />
             <Setter Property="FontWeight" Value="SemiBold" />
-            <Setter Property="Margin" Value="0,6,0,0" />
+            <Setter Property="Margin" Value="0,7,0,0" />
         </Style>
-        <Style x:Key="ScreenGrid" TargetType="Grid">
-            <Setter Property="Margin" Value="8" />
+        <Style x:Key="FilterTextBox" TargetType="TextBox">
+            <Setter Property="MinHeight" Value="36" />
+            <Setter Property="Padding" Value="10,7" />
+            <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
         </Style>
-    </Window.Resources>
-    <DockPanel Background="#F4F6F8">
-        <Border DockPanel.Dock="Top" Background="#1F2937" Padding="16,12">
-            <DockPanel>
-                <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
-                    <Button Content="Import Workbook" Margin="0,0,8,0" Padding="12,6" Click="ImportWorkbook_Click" />
-                    <Button Content="Export CSV" Margin="0,0,8,0" Padding="12,6" Click="ExportCsv_Click" />
-                    <Button Content="Backup" Padding="12,6" Click="Backup_Click" />
-                </StackPanel>
+        <Style TargetType="ComboBox">
+            <Setter Property="MinHeight" Value="36" />
+            <Setter Property="Padding" Value="8,5" />
+        </Style>
+        <Style TargetType="DataGrid">
+            <Setter Property="Background" Value="White" />
+            <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="GridLinesVisibility" Value="Horizontal" />
+            <Setter Property="HorizontalGridLinesBrush" Value="#E8EDF3" />
+            <Setter Property="VerticalGridLinesBrush" Value="Transparent" />
+            <Setter Property="AlternatingRowBackground" Value="#F8FAFC" />
+            <Setter Property="RowBackground" Value="White" />
+            <Setter Property="RowHeight" Value="38" />
+            <Setter Property="ColumnHeaderHeight" Value="40" />
+            <Setter Property="HeadersVisibility" Value="Column" />
+            <Setter Property="CanUserAddRows" Value="False" />
+            <Setter Property="SelectionMode" Value="Single" />
+            <Setter Property="SelectionUnit" Value="FullRow" />
+            <Setter Property="FrozenColumnCount" Value="1" />
+        </Style>
+        <Style x:Key="DetailPanel" TargetType="Border">
+            <Setter Property="Background" Value="White" />
+            <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="16" />
+            <Setter Property="Margin" Value="12,0,0,0" />
+        </Style>
+        <DataTemplate x:Key="RecordDetailTemplate">
+            <Border BorderBrush="#E8EDF3" BorderThickness="0,0,0,1" Padding="0,8">
                 <StackPanel>
-                    <TextBlock Text="360 Painting Tracker" Foreground="White" FontSize="22" FontWeight="SemiBold" />
-                    <TextBlock x:Name="StatusText" Text="Loading workbook data..." Foreground="#CBD5E1" Margin="0,3,0,0" />
+                    <TextBlock Text="{Binding Label}" Foreground="{StaticResource MutedBrush}" FontSize="11" />
+                    <TextBlock Text="{Binding Value}" Foreground="{StaticResource TextBrush}" TextWrapping="Wrap" Margin="0,3,0,0" />
+                </StackPanel>
+            </Border>
+        </DataTemplate>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="#172033">
+            <DockPanel>
+                <Border DockPanel.Dock="Top" Height="94" Margin="16,14,16,8" Background="White" CornerRadius="6">
+                    <Image Source="Assets/HeaderPlaceholder.png"
+                           Stretch="Uniform"
+                           ToolTip="Replace Assets/HeaderPlaceholder.png with the final header image." />
+                </Border>
+
+                <StackPanel DockPanel.Dock="Bottom" Margin="16,12,16,18">
+                    <TextBlock Text="DATA STATUS" Foreground="#7F91A8" FontSize="11" FontWeight="SemiBold" />
+                    <TextBlock x:Name="StatusText"
+                               Text="Loading workbook data..."
+                               Foreground="#CBD5E1"
+                               TextWrapping="Wrap"
+                               Margin="0,7,0,0"
+                               FontSize="12" />
+                </StackPanel>
+
+                <StackPanel Margin="0,8,0,0">
+                    <Button Style="{StaticResource NavButton}" Content="Dashboard" Tag="0" Click="Navigation_Click" />
+                    <Button Style="{StaticResource NavButton}" Content="Completed Jobs" Tag="1" Click="Navigation_Click" />
+                    <Button Style="{StaticResource NavButton}" Content="Scheduled Jobs" Tag="2" Click="Navigation_Click" />
+                    <Button Style="{StaticResource NavButton}" Content="Estimates" Tag="3" Click="Navigation_Click" />
+                    <Button Style="{StaticResource NavButton}" Content="Close Rate" Tag="4" Click="Navigation_Click" />
+                    <Button Style="{StaticResource NavButton}" Tag="5" Click="Navigation_Click">
+                        <DockPanel LastChildFill="True">
+                            <Border x:Name="IssueBadge" DockPanel.Dock="Right" Background="#DC2626" CornerRadius="9" Padding="6,1">
+                                <TextBlock x:Name="IssueBadgeText" Text="0" Foreground="White" FontSize="11" />
+                            </Border>
+                            <TextBlock Text="Import Review" />
+                        </DockPanel>
+                    </Button>
+                    <Button Style="{StaticResource NavButton}" Content="Settings" Tag="6" Click="Navigation_Click" />
                 </StackPanel>
             </DockPanel>
         </Border>
 
-        <TabControl x:Name="MainTabs" Margin="14">
-            <TabItem Header="Dashboard">
-                <ScrollViewer>
-                    <StackPanel Margin="4">
-                        <UniformGrid Columns="4" Margin="0,0,0,12">
-                            <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Completed Revenue" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="CompletedRevenueText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
-                            <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Scheduled Revenue" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="ScheduledRevenueText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
-                            <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Estimate Revenue" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="EstimateRevenueText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
-                            <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Close Rate" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="CloseRateText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
-                        </UniformGrid>
-                        <UniformGrid Columns="4">
-                            <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Completed Jobs" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="CompletedCountText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
-                            <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Scheduled Jobs" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="ScheduledCountText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
-                            <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Estimates" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="EstimateCountText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
-                            <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Validation Issues" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="IssueCountText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
-                        </UniformGrid>
-                        <TextBlock Text="Formula parity variances" FontSize="16" FontWeight="SemiBold" Margin="0,18,0,8" />
-                        <DataGrid x:Name="ParityGrid" AutoGenerateColumns="True" IsReadOnly="True" MaxHeight="260" />
-                    </StackPanel>
-                </ScrollViewer>
-            </TabItem>
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="70" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
 
-            <TabItem Header="Completed Jobs">
-                <Grid Style="{StaticResource ScreenGrid}">
-                    <DockPanel>
-                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
-                            <TextBox x:Name="CompletedSearch" Width="260" Margin="0,0,8,0" TextChanged="FilterTextChanged" />
-                            <TextBlock Text="Search customer, status, notes, or financial values" VerticalAlignment="Center" Foreground="#64748B" />
+            <Border Grid.Row="0" Background="White" BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,0,0,1">
+                <DockPanel Margin="22,0">
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button Content="Export CSV" Margin="0,0,8,0" Click="ExportCsv_Click" />
+                        <Button Content="More ▾" Click="MoreActions_Click" />
+                        <Button Content="Import Workbook" Style="{StaticResource PrimaryButton}" Margin="8,0,0,0" Click="ImportWorkbook_Click" />
+                    </StackPanel>
+                    <TextBlock x:Name="PageTitle" Text="Dashboard" Foreground="{StaticResource TextBrush}" FontSize="18" FontWeight="SemiBold" VerticalAlignment="Center" />
+                </DockPanel>
+            </Border>
+
+            <TabControl x:Name="MainTabs" Grid.Row="1" Background="Transparent" BorderThickness="0" SelectionChanged="MainTabs_SelectionChanged">
+                <TabControl.Template>
+                    <ControlTemplate TargetType="TabControl">
+                        <ContentPresenter ContentSource="SelectedContent" />
+                    </ControlTemplate>
+                </TabControl.Template>
+
+                <TabItem Header="Dashboard">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <StackPanel Margin="24">
+                            <TextBlock Text="Business overview" Style="{StaticResource SectionTitle}" />
+                            <TextBlock Text="Current totals from the imported workbook. Select a navigation item to review the underlying records." Style="{StaticResource SectionSubtitle}" />
+                            <UniformGrid Columns="4" Margin="0,22,0,8">
+                                <Border Style="{StaticResource MetricCard}" BorderBrush="#BFDBFE">
+                                    <StackPanel><TextBlock Text="Completed Revenue" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="CompletedRevenueText" Style="{StaticResource MetricValue}" /><TextBlock Text="Completed work" Foreground="#2563EB" Margin="0,8,0,0" /></StackPanel>
+                                </Border>
+                                <Border Style="{StaticResource MetricCard}" BorderBrush="#C7D2FE">
+                                    <StackPanel><TextBlock Text="Scheduled Revenue" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="ScheduledRevenueText" Style="{StaticResource MetricValue}" /><TextBlock Text="Upcoming pipeline" Foreground="#4F46E5" Margin="0,8,0,0" /></StackPanel>
+                                </Border>
+                                <Border Style="{StaticResource MetricCard}" BorderBrush="#BBF7D0">
+                                    <StackPanel><TextBlock Text="Estimate Revenue" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="EstimateRevenueText" Style="{StaticResource MetricValue}" /><TextBlock Text="Open estimates" Foreground="#15803D" Margin="0,8,0,0" /></StackPanel>
+                                </Border>
+                                <Border Style="{StaticResource MetricCard}" BorderBrush="#FDE68A">
+                                    <StackPanel><TextBlock Text="Close Rate" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="CloseRateText" Style="{StaticResource MetricValue}" /><TextBlock Text="Estimate conversion" Foreground="#A16207" Margin="0,8,0,0" /></StackPanel>
+                                </Border>
+                            </UniformGrid>
+                            <UniformGrid Columns="4">
+                                <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Completed Jobs" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="CompletedCountText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
+                                <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Scheduled Jobs" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="ScheduledCountText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
+                                <Border Style="{StaticResource MetricCard}"><StackPanel><TextBlock Text="Estimates" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="EstimateCountText" Style="{StaticResource MetricValue}" /></StackPanel></Border>
+                                <Border Style="{StaticResource MetricCard}" BorderBrush="#FECACA"><StackPanel><TextBlock Text="Validation Issues" Style="{StaticResource MetricLabel}" /><TextBlock x:Name="IssueCountText" Style="{StaticResource MetricValue}" Foreground="#B91C1C" /><TextBlock Text="Review recommended" Foreground="#B91C1C" Margin="0,8,0,0" /></StackPanel></Border>
+                            </UniformGrid>
+                            <Border Background="White" BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" CornerRadius="8" Padding="16" Margin="0,10,12,0">
+                                <StackPanel>
+                                    <TextBlock Text="Formula parity variances" FontSize="17" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" />
+                                    <TextBlock Text="Differences between imported workbook values and application calculations." Style="{StaticResource SectionSubtitle}" Margin="0,4,0,12" />
+                                    <DataGrid x:Name="ParityGrid" AutoGenerateColumns="True" IsReadOnly="True" MaxHeight="280" AutoGeneratingColumn="Grid_AutoGeneratingColumn" AutoGeneratedColumns="Grid_AutoGeneratedColumns" />
+                                </StackPanel>
+                            </Border>
                         </StackPanel>
-                        <DataGrid x:Name="CompletedGrid" AutoGenerateColumns="True" IsReadOnly="False" />
-                    </DockPanel>
-                </Grid>
-            </TabItem>
-            <TabItem Header="Scheduled Jobs">
-                <Grid Style="{StaticResource ScreenGrid}">
-                    <DockPanel>
-                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
-                            <TextBox x:Name="ScheduledSearch" Width="260" Margin="0,0,8,0" TextChanged="FilterTextChanged" />
-                            <TextBlock Text="Search customer, month, status, notes, or amounts" VerticalAlignment="Center" Foreground="#64748B" />
+                    </ScrollViewer>
+                </TabItem>
+
+                <TabItem Header="Completed Jobs">
+                    <Grid Margin="24">
+                        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                        <StackPanel>
+                            <TextBlock Text="Completed Jobs" Style="{StaticResource SectionTitle}" />
+                            <TextBlock Text="Review completed work, payment status, costs, margins, and notes." Style="{StaticResource SectionSubtitle}" />
                         </StackPanel>
-                        <DataGrid x:Name="ScheduledGrid" AutoGenerateColumns="True" IsReadOnly="False" />
-                    </DockPanel>
-                </Grid>
-            </TabItem>
-            <TabItem Header="Estimates">
-                <Grid Style="{StaticResource ScreenGrid}">
-                    <DockPanel>
-                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
-                            <TextBox x:Name="EstimatesSearch" Width="260" Margin="0,0,8,0" TextChanged="FilterTextChanged" />
-                            <TextBlock Text="Search names, lead source, status, or estimate totals" VerticalAlignment="Center" Foreground="#64748B" />
-                        </StackPanel>
-                        <DataGrid x:Name="EstimatesGrid" AutoGenerateColumns="True" IsReadOnly="False" />
-                    </DockPanel>
-                </Grid>
-            </TabItem>
-            <TabItem Header="Close Rate"><Grid Style="{StaticResource ScreenGrid}"><DataGrid x:Name="CloseRateGrid" AutoGenerateColumns="True" IsReadOnly="False" /></Grid></TabItem>
-            <TabItem Header="Import Review"><Grid Style="{StaticResource ScreenGrid}"><DataGrid x:Name="IssuesGrid" AutoGenerateColumns="True" IsReadOnly="True" /></Grid></TabItem>
-            <TabItem Header="Settings">
-                <StackPanel Margin="8">
-                    <TextBlock Text="Workbook contract" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,8" />
-                    <DataGrid x:Name="MappingGrid" AutoGenerateColumns="True" IsReadOnly="True" Height="360" />
-                    <TextBlock Text="Imported rows can be marked read-only or archived in the grid-backed model. CSV export keeps source sheet and header order." Margin="0,14,0,0" TextWrapping="Wrap" />
-                </StackPanel>
-            </TabItem>
-        </TabControl>
-    </DockPanel>
+                        <DockPanel Grid.Row="1" Margin="0,18,0,12">
+                            <CheckBox x:Name="CompletedAllColumns" DockPanel.Dock="Right" Content="Show all workbook columns" VerticalAlignment="Center" Checked="ColumnVisibilityChanged" Unchecked="ColumnVisibilityChanged" />
+                            <ComboBox x:Name="CompletedRecordFilter" Width="135" Margin="0,0,8,0" SelectedIndex="0" SelectionChanged="FilterSelectionChanged">
+                                <ComboBoxItem Content="Active records" /><ComboBoxItem Content="All records" /><ComboBoxItem Content="Archived only" />
+                            </ComboBox>
+                            <TextBox x:Name="CompletedSearch" Width="310" Style="{StaticResource FilterTextBox}" TextChanged="FilterTextChanged" ToolTip="Search customer, status, notes, or financial values" />
+                            <TextBlock Text="Search completed jobs…" Foreground="#94A3B8" Margin="-300,0,0,0" IsHitTestVisible="False" VerticalAlignment="Center">
+                                <TextBlock.Style>
+                                    <Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed" /><Style.Triggers><DataTrigger Binding="{Binding Text, ElementName=CompletedSearch}" Value=""><Setter Property="Visibility" Value="Visible" /></DataTrigger></Style.Triggers></Style>
+                                </TextBlock.Style>
+                            </TextBlock>
+                        </DockPanel>
+                        <Grid Grid.Row="2">
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="330" /></Grid.ColumnDefinitions>
+                            <DataGrid x:Name="CompletedGrid" AutoGenerateColumns="True" IsReadOnly="False" SelectionChanged="RecordGrid_SelectionChanged" AutoGeneratingColumn="Grid_AutoGeneratingColumn" AutoGeneratedColumns="Grid_AutoGeneratedColumns" />
+                            <Border Grid.Column="1" Style="{StaticResource DetailPanel}">
+                                <DockPanel>
+                                    <TextBlock DockPanel.Dock="Top" Text="Selected job" FontSize="17" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" Margin="0,0,0,12" />
+                                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                        <ItemsControl x:Name="CompletedDetails" ItemTemplate="{StaticResource RecordDetailTemplate}" />
+                                    </ScrollViewer>
+                                </DockPanel>
+                            </Border>
+                        </Grid>
+                    </Grid>
+                </TabItem>
+
+                <TabItem Header="Scheduled Jobs">
+                    <Grid Margin="24">
+                        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                        <StackPanel><TextBlock Text="Scheduled Jobs" Style="{StaticResource SectionTitle}" /><TextBlock Text="Track upcoming work, projected costs, commissions, and margins." Style="{StaticResource SectionSubtitle}" /></StackPanel>
+                        <DockPanel Grid.Row="1" Margin="0,18,0,12">
+                            <CheckBox x:Name="ScheduledAllColumns" DockPanel.Dock="Right" Content="Show all workbook columns" VerticalAlignment="Center" Checked="ColumnVisibilityChanged" Unchecked="ColumnVisibilityChanged" />
+                            <ComboBox x:Name="ScheduledRecordFilter" Width="135" Margin="0,0,8,0" SelectedIndex="0" SelectionChanged="FilterSelectionChanged"><ComboBoxItem Content="Active records" /><ComboBoxItem Content="All records" /><ComboBoxItem Content="Archived only" /></ComboBox>
+                            <TextBox x:Name="ScheduledSearch" Width="310" Style="{StaticResource FilterTextBox}" TextChanged="FilterTextChanged" ToolTip="Search customer, month, status, notes, or amounts" />
+                        </DockPanel>
+                        <Grid Grid.Row="2">
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="330" /></Grid.ColumnDefinitions>
+                            <DataGrid x:Name="ScheduledGrid" AutoGenerateColumns="True" IsReadOnly="False" SelectionChanged="RecordGrid_SelectionChanged" AutoGeneratingColumn="Grid_AutoGeneratingColumn" AutoGeneratedColumns="Grid_AutoGeneratedColumns" />
+                            <Border Grid.Column="1" Style="{StaticResource DetailPanel}">
+                                <DockPanel><TextBlock DockPanel.Dock="Top" Text="Selected job" FontSize="17" FontWeight="SemiBold" Margin="0,0,0,12" /><ScrollViewer VerticalScrollBarVisibility="Auto"><ItemsControl x:Name="ScheduledDetails" ItemTemplate="{StaticResource RecordDetailTemplate}" /></ScrollViewer></DockPanel>
+                            </Border>
+                        </Grid>
+                    </Grid>
+                </TabItem>
+
+                <TabItem Header="Estimates">
+                    <Grid Margin="24">
+                        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                        <StackPanel><TextBlock Text="Estimates" Style="{StaticResource SectionTitle}" /><TextBlock Text="Review prospects, lead sources, statuses, and estimate totals." Style="{StaticResource SectionSubtitle}" /></StackPanel>
+                        <DockPanel Grid.Row="1" Margin="0,18,0,12">
+                            <CheckBox x:Name="EstimatesAllColumns" DockPanel.Dock="Right" Content="Show all workbook columns" VerticalAlignment="Center" Checked="ColumnVisibilityChanged" Unchecked="ColumnVisibilityChanged" />
+                            <ComboBox x:Name="EstimatesRecordFilter" Width="135" Margin="0,0,8,0" SelectedIndex="0" SelectionChanged="FilterSelectionChanged"><ComboBoxItem Content="Active records" /><ComboBoxItem Content="All records" /><ComboBoxItem Content="Archived only" /></ComboBox>
+                            <TextBox x:Name="EstimatesSearch" Width="310" Style="{StaticResource FilterTextBox}" TextChanged="FilterTextChanged" ToolTip="Search names, lead source, status, or estimate totals" />
+                        </DockPanel>
+                        <Grid Grid.Row="2">
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="330" /></Grid.ColumnDefinitions>
+                            <DataGrid x:Name="EstimatesGrid" AutoGenerateColumns="True" IsReadOnly="False" SelectionChanged="RecordGrid_SelectionChanged" AutoGeneratingColumn="Grid_AutoGeneratingColumn" AutoGeneratedColumns="Grid_AutoGeneratedColumns" />
+                            <Border Grid.Column="1" Style="{StaticResource DetailPanel}">
+                                <DockPanel><TextBlock DockPanel.Dock="Top" Text="Selected estimate" FontSize="17" FontWeight="SemiBold" Margin="0,0,0,12" /><ScrollViewer VerticalScrollBarVisibility="Auto"><ItemsControl x:Name="EstimatesDetails" ItemTemplate="{StaticResource RecordDetailTemplate}" /></ScrollViewer></DockPanel>
+                            </Border>
+                        </Grid>
+                    </Grid>
+                </TabItem>
+
+                <TabItem Header="Close Rate">
+                    <Grid Margin="24">
+                        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                        <StackPanel Margin="0,0,0,18"><TextBlock Text="Close Rate" Style="{StaticResource SectionTitle}" /><TextBlock Text="Sales conversion figures imported from the workbook." Style="{StaticResource SectionSubtitle}" /></StackPanel>
+                        <DataGrid Grid.Row="1" x:Name="CloseRateGrid" AutoGenerateColumns="True" IsReadOnly="False" AutoGeneratingColumn="Grid_AutoGeneratingColumn" AutoGeneratedColumns="Grid_AutoGeneratedColumns" />
+                    </Grid>
+                </TabItem>
+
+                <TabItem Header="Import Review">
+                    <Grid Margin="24">
+                        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                        <StackPanel Margin="0,0,0,18"><TextBlock Text="Import Review" Style="{StaticResource SectionTitle}" /><TextBlock Text="Resolve malformed or suspicious workbook values before relying on reports." Style="{StaticResource SectionSubtitle}" /></StackPanel>
+                        <DataGrid Grid.Row="1" x:Name="IssuesGrid" AutoGenerateColumns="False" IsReadOnly="True">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Worksheet" Binding="{Binding Worksheet}" Width="150" />
+                                <DataGridTextColumn Header="Row" Binding="{Binding RowNumber}" Width="70" />
+                                <DataGridTextColumn Header="Field" Binding="{Binding Column}" Width="130" />
+                                <DataGridTextColumn Header="Current value" Binding="{Binding Value}" Width="150" />
+                                <DataGridTextColumn Header="Problem" Binding="{Binding Issue}" Width="*" MinWidth="220" />
+                                <DataGridTextColumn Header="Suggested correction" Binding="{Binding SuggestedAction}" Width="*" MinWidth="260" />
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Grid>
+                </TabItem>
+
+                <TabItem Header="Settings">
+                    <Grid Margin="24">
+                        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                        <StackPanel><TextBlock Text="Settings" Style="{StaticResource SectionTitle}" /><TextBlock Text="Workbook compatibility and advanced import configuration." Style="{StaticResource SectionSubtitle}" /></StackPanel>
+                        <Border Grid.Row="1" Background="#EFF6FF" BorderBrush="#BFDBFE" BorderThickness="1" CornerRadius="8" Padding="14" Margin="0,18,0,14">
+                            <TextBlock Text="Imported rows preserve the original worksheet and header structure. CSV export keeps source sheet and header order." Foreground="#1E40AF" TextWrapping="Wrap" />
+                        </Border>
+                        <Expander Grid.Row="2" Header="Advanced workbook mappings" IsExpanded="False">
+                            <DataGrid x:Name="MappingGrid" AutoGenerateColumns="True" IsReadOnly="True" Margin="0,10,0,0" AutoGeneratingColumn="Grid_AutoGeneratingColumn" AutoGeneratedColumns="Grid_AutoGeneratedColumns" />
+                        </Expander>
+                    </Grid>
+                </TabItem>
+            </TabControl>
+        </Grid>
+    </Grid>
+
 </Window>

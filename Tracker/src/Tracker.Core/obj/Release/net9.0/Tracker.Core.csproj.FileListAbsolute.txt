@@ -1,0 +1,12 @@
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\bin\Release\net9.0\Tracker.Core.deps.json
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\bin\Release\net9.0\Tracker.Core.dll
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\bin\Release\net9.0\Tracker.Core.pdb
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\Tracker.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\Tracker.Core.AssemblyInfoInputs.cache
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\Tracker.Core.AssemblyInfo.cs
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\Tracker.Core.csproj.CoreCompileInputs.cache
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\Tracker.Core.sourcelink.json
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\Tracker.Core.dll
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\refint\Tracker.Core.dll
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\Tracker.Core.pdb
+C:\dev\Tracker\360Painting\Tracker\src\Tracker.Core\obj\Release\net9.0\ref\Tracker.Core.dll
